@@ -355,7 +355,7 @@ const SEARCH_INDEX = [
   {
 	title : "Marvel Girl (Jean Grey)",
 	url : "equipes/x-men/jean-grey.html",
-	type : ["Héros", "Ennemi"],
+	type : ["Héros"],
 	content : "Marvel Girl Jean Grey Phenix Phoenix Dark Noir mutant Madelyn Pryor Summers Xmen X-Men Cerebro marvelgirl jeangrey"
   },
   {
