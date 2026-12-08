@@ -341,6 +341,12 @@ const SEARCH_INDEX = [
 	content : "jocaste jocasta ultron vision hank pym janet van dyne guepe guêpe wasp ant avengers tony stark iron man antman ironman robot androide"
   },
   {
+	title : "La Torche Humaine (Jim Hammond)",
+	url : "heros/jim-hammond.html",
+	type : ["Héros"],
+	content : "jim hammond torche humaine human torch vision ultron jocaste synthezoide robot androide"
+  },
+  {
 	title : "Professeur X (Charles Xavier)",
 	url : "equipes/x-men/charles-xavier.html",
 	type : ["Héros"],
