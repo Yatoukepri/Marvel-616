@@ -329,6 +329,12 @@ const SEARCH_INDEX = [
 	content : "darkhawk christopher powell amulette edge falconer edgeman mike grace bazin new warriors newwarriors avengers defenders gardiens galaxie"
   },
   {
+	title : "Hawkeye (Kate Bishop)",
+	url : "heros/kate-bishop.html",
+	type : ["Héros"],
+	content : "Kate Katherine Bishop Clint Barton Hawkeye young avengers arc flèche fleche archer faucon"
+  },
+  {
 	title : "Jocaste",
 	url : "heros/jocaste.html",
 	type : ["Héros"],
