@@ -91,7 +91,7 @@ const SEARCH_INDEX = [
   {
 	title : "Black Widow (Natasha Romanoff)",
 	url : "heros/black-widow.html",
-	type : ["Héros"],
+	type : ["Héros", "Anti-Héros"],
 	content : "Natasha Romanoff avengers espion black widow veuve noire russie russe blackwidow champions los angeles heroes heros à a louer héros marvel knights"
   },
   {
